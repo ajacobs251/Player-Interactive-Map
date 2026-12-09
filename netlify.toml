@@ -1,0 +1,10 @@
+# Static site: no build step. Netlify serves index.html from the repo root.
+[build]
+  publish = "."
+  command = ""
+
+# Keep the campaign map out of search engines; anyone with the link can still open it.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
